@@ -1,0 +1,15 @@
+
+z <nombre del archivo a subir a repositorio  externo>
+git commit
+ git config --global user.email "omarmosqueraacosta05@gmail.com
+ git config --global user.name "Omar Mosquera"
+ git commit -m "Este es mi primer commit"
+ git push -u origin
+ git add
+ git remote add origin
+
+  cd /home/alejandro/Documentos/Prueba_git
+   git status
+   git commit -m "mi primer commit"
+   git push -u origin
+   
